@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Alice Johnson",
+        "employee_id": "E001",
+        "department": "Human Resources",
+        "job_title": "HR Manager",
+        "email": "alice.johnson@example.com",
+        "phone_number": "555-1234",
+        "hire_date": "2015-06-01"
+    },
+    {
+        "name": "Bob Smith",
+        "employee_id": "E002",
+        "department": "Engineering",
+        "job_title": "Software Engineer",
+        "email": "bob.smith@example.com",
+        "phone_number": "555-5678",
+        "hire_date": "2018-09-15"
+    },
+    {
+        "name": "Carol Lee",
+        "employee_id": "E003",
+        "department": "Marketing",
+        "job_title": "Marketing Specialist",
+        "email": "carol.lee@example.com",
+        "phone_number": "555-8765",
+        "hire_date": "2020-01-20"
+    },
+    {
+        "name": "David Kim",
+        "employee_id": "E004",
+        "department": "Finance",
+        "job_title": "Financial Analyst",
+        "email": "david.kim@example.com",
+        "phone_number": "555-4321",
+        "hire_date": "2017-03-10"
+    },
+    {
+        "name": "Eva Martinez",
+        "employee_id": "E005",
+        "department": "Sales",
+        "job_title": "Sales Executive",
+        "email": "eva.martinez@example.com",
+        "phone_number": "555-6789",
+        "hire_date": "2019-11-05"
+    }
+]
